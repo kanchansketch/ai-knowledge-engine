@@ -1,0 +1,18 @@
+{
+  "name": "Knowledge Engine — Autonomous Learning OS",
+  "short_name": "Knowledge Engine",
+  "description": "An offline-first AI knowledge & competency graph that automatically researches topics, evaluates proficiency, and aligns learning with career goals.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6f0",
+  "theme_color": "#3da44d",
+  "categories": ["education", "productivity", "developer-tools"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
